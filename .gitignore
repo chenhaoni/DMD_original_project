@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Generated experiment data. Keep the directory skeleton only.
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Archived local environments are machine-specific and reproducible.
+archive/legacy_environments/
